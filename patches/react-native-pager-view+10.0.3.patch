@@ -1,0 +1,24 @@
+diff --git a/node_modules/react-native-pager-view/src/PagerViewNativeComponent.ts b/node_modules/react-native-pager-view/src/PagerViewNativeComponent.ts
+index 32e56bf..b183e65 100644
+--- a/node_modules/react-native-pager-view/src/PagerViewNativeComponent.ts
++++ b/node_modules/react-native-pager-view/src/PagerViewNativeComponent.ts
+@@ -40,16 +40,16 @@ type PagerViewViewType = HostComponent<NativeProps>;
+ 
+ export interface NativeCommands {
+   setPage: (
+-    viewRef: React.ComponentRef<PagerViewViewType>,
++    viewRef: React.ElementRef<PagerViewViewType>,
+     selectedPage: CodegenTypes.Int32,
+     animation: string
+   ) => void;
+   setPageWithoutAnimation: (
+-    viewRef: React.ComponentRef<PagerViewViewType>,
++    viewRef: React.ElementRef<PagerViewViewType>,
+     selectedPage: CodegenTypes.Int32
+   ) => void;
+   setScrollEnabledImperatively: (
+-    viewRef: React.ComponentRef<PagerViewViewType>,
++    viewRef: React.ElementRef<PagerViewViewType>,
+     scrollEnabled: boolean
+   ) => void;
+ }

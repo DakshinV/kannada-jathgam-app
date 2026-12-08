@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "269710461978",
+    "project_id": "kannadam-jadakam",
+    "storage_bucket": "kannadam-jadakam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269710461978:android:e925c384c77ece0f4695a3",
+        "android_client_info": {
+          "package_name": "com.kannadamjadagamapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "269710461978-sg8bkrn2n5n20jlu2ogp0tq320i7a7fa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_L-uLlASBScy5gGO-MXS--VHQTld06Dg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "269710461978-sg8bkrn2n5n20jlu2ogp0tq320i7a7fa.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

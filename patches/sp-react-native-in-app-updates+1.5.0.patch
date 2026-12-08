@@ -1,0 +1,12 @@
+diff --git a/node_modules/sp-react-native-in-app-updates/src/index.js b/node_modules/sp-react-native-in-app-updates/src/index.js
+index 0f2914b..198b52a 100644
+--- a/node_modules/sp-react-native-in-app-updates/src/index.js
++++ b/node_modules/sp-react-native-in-app-updates/src/index.js
+@@ -6,6 +6,6 @@ export {
+ } from './types';
+ 
+ // @ts-expect-error
+-import InAppUpdates from './InAppUpdates';
++import InAppUpdates from './InAppUpdates.android';
+ 
+ export default InAppUpdates;

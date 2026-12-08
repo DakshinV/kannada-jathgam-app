@@ -1,0 +1,50 @@
+// Component/model/google modal
+
+// Component/model/modal.jsx
+
+import React, {useState} from 'react';
+import {Button, Text, View,TouchableOpacity,Image} from 'react-native';
+import Modal from 'react-native-modal';
+
+
+
+function GoogleModalView() {
+  const [isModalVisible, setModalVisible] = useState(false);
+
+  const toggleModal = () => {
+    setModalVisible(!isModalVisible);
+  };
+
+ 
+
+ 
+
+  return (
+    
+      
+      <Modal isVisible={isModalVisible}
+    
+      backdropOpacity = {0.4}
+      onBackdropPress = {()=>setModalVisible(false)}
+      backdropColor = 'skyblue'
+      onBackButtonPress={()=>setModalVisible(false)}
+      style={{
+        flex:1,
+        justifyContent:'flex-end',
+        margin:0
+      }}>
+        <View style={{backgroundColor:"white",width:'100%',alignSelf:'center',paddingVertical:20,borderTopLeftRadius:40,borderTopRightRadius:40}}>
+       
+        <TouchableOpacity style={{marginTop:20,backgroundColor:"#A81C1E",marginHorizontal:60,padding:10,borderRadius:20,elevation:5}} onPress={toggleModal}>
+        <Text style={{textAlign:'center',fontSize:16,color:"white"}}>google</Text>
+        </TouchableOpacity>
+          
+                </View>
+       
+      </Modal>
+     
+    
+  );
+}
+
+export default GoogleModalView;
